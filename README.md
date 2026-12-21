@@ -35,6 +35,7 @@ Star counts are a snapshot of **2026-12-13** — this space moves fast; treat th
 |---|---|---|
 | [vLLM](https://github.com/vllm-project/vllm) | 98.8k | The de-facto standard. PagedAttention, continuous batching, a huge model/backend matrix. Read it to learn how a production serving stack layers scheduler / KV cache / workers / API. Codebase is large — read with a question, not cover-to-cover. |
 | [SGLang](https://github.com/sgl-project/sglang) | 39.8k | Frontend-compiler-runtime co-design; RadixAttention automatic prefix caching; strong structured-generation story. Read it to learn how a language frontend shapes engine internals. |
+| [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) | 0 (2026-12-21) | Read the DFlash2 replay path to see how a hybrid model commits recurrent state for the accepted prefix after verification. Runs as a CUDA add-on to SGLang. |
 | [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | 15.3k | NVIDIA's official stack: in-flight batching, plugin/kernel layering, heavy quantization. Read it to learn vendor-grade kernel orchestration (and its complexity cost). |
 | [LMDeploy](https://github.com/InternLM/lmdeploy) | 8.2k | TurboMind engine + compression + serving toolkit. Read it as a second opinion on serving-stack layering, at a more readable size than vLLM. |
 | [DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | 43.4k | Training-first, but its inference branch carries the lineage of early system-level offload research. Read selectively for historical context. |
